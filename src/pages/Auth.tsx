@@ -118,7 +118,7 @@ const Auth = () => {
                   {isLoading ? 'Iniciando...' : 'Iniciar Sesión'}
                 </Button>
               </form>
-            </TabsContent>
+            </TabsContent> 
             
             <TabsContent value="signup">
               <form onSubmit={handleSignUp} className="space-y-4">
