@@ -26,7 +26,7 @@ const Auth = () => {
       if (error) {
         toast({
           title: 'Error',
-          description: error.message,
+          description: error.message, 
           variant: 'destructive',
         });
       } else {
@@ -39,7 +39,7 @@ const Auth = () => {
     } catch (error) {
       toast({
         title: 'Error',
-        description: 'Algo salió mal. Inténtalo de nuevo.',
+        description: 'Algo salió mal!  Inténtalo de nuevo.',
         variant: 'destructive',
       });
     } finally {
@@ -95,7 +95,7 @@ const Auth = () => {
             <TabsContent value="signin">
               <form onSubmit={handleSignIn} className="space-y-4">
                 <div className="space-y-2">
-                  <Label htmlFor="email">Email</Label>
+                  <Label htmlFor="email">Correo</Label>
                   <Input
                     id="email"
                     type="email"
